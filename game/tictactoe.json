@@ -1,0 +1,15 @@
+{
+  "board": [
+    [" ", " ", " "],
+    [" ", " ", " "],
+    [" ", " ", " "]
+  ],
+  "status": "Your turn! Click any empty square below to play as X.",
+  "last_player": "",
+  "game_over": false,
+  "score": {
+    "player_wins": 0,
+    "ai_wins": 0,
+    "draws": 0
+  }
+}
